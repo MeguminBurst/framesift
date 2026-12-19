@@ -1,0 +1,6 @@
+{
+  "longestMs": 50,
+  "blockedMs": 100,
+  "layouts": 80,
+  "busyDeltaMs": 30
+}

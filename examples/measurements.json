@@ -1,0 +1,125 @@
+{
+  "chrome": "159.0.8154.59",
+  "results": [
+    {
+      "mode": "slow",
+      "number": 1,
+      "checksum": 65079,
+      "busyMs": 576.747,
+      "blockedMs": 304.952,
+      "longestMs": 235.231,
+      "longTasks": 3,
+      "layouts": 680,
+      "layoutMs": 415.193,
+      "durationMs": 982.268
+    },
+    {
+      "mode": "fast",
+      "number": 1,
+      "checksum": 65079,
+      "busyMs": 94.228,
+      "blockedMs": 0,
+      "longestMs": 26.091,
+      "longTasks": 0,
+      "layouts": 4,
+      "layoutMs": 10.384,
+      "durationMs": 528.89
+    },
+    {
+      "mode": "fast",
+      "number": 2,
+      "checksum": 65079,
+      "busyMs": 90.865,
+      "blockedMs": 0,
+      "longestMs": 24.653,
+      "longTasks": 0,
+      "layouts": 4,
+      "layoutMs": 9.538,
+      "durationMs": 529.347
+    },
+    {
+      "mode": "slow",
+      "number": 2,
+      "checksum": 65079,
+      "busyMs": 490.224,
+      "blockedMs": 227.22,
+      "longestMs": 198.965,
+      "longTasks": 3,
+      "layouts": 680,
+      "layoutMs": 349.434,
+      "durationMs": 916.928
+    },
+    {
+      "mode": "slow",
+      "number": 3,
+      "checksum": 65079,
+      "busyMs": 502.489,
+      "blockedMs": 243.744,
+      "longestMs": 201.481,
+      "longTasks": 3,
+      "layouts": 680,
+      "layoutMs": 361.968,
+      "durationMs": 931.954
+    },
+    {
+      "mode": "fast",
+      "number": 3,
+      "checksum": 65079,
+      "busyMs": 101.12,
+      "blockedMs": 0,
+      "longestMs": 24.347,
+      "longTasks": 0,
+      "layouts": 4,
+      "layoutMs": 10.016,
+      "durationMs": 513.56
+    },
+    {
+      "mode": "fast",
+      "number": 4,
+      "checksum": 65079,
+      "busyMs": 99.056,
+      "blockedMs": 0,
+      "longestMs": 25.122,
+      "longTasks": 0,
+      "layouts": 4,
+      "layoutMs": 9.453,
+      "durationMs": 514.984
+    },
+    {
+      "mode": "slow",
+      "number": 4,
+      "checksum": 65079,
+      "busyMs": 555.956,
+      "blockedMs": 273.445,
+      "longestMs": 204.909,
+      "longTasks": 3,
+      "layouts": 680,
+      "layoutMs": 395.039,
+      "durationMs": 960.935
+    },
+    {
+      "mode": "slow",
+      "number": 5,
+      "checksum": 65079,
+      "busyMs": 606.211,
+      "blockedMs": 318.868,
+      "longestMs": 235.501,
+      "longTasks": 3,
+      "layouts": 680,
+      "layoutMs": 432.629,
+      "durationMs": 1013.047
+    },
+    {
+      "mode": "fast",
+      "number": 5,
+      "checksum": 65079,
+      "busyMs": 118.067,
+      "blockedMs": 0,
+      "longestMs": 28.611,
+      "longTasks": 0,
+      "layouts": 4,
+      "layoutMs": 13.545,
+      "durationMs": 520.785
+    }
+  ]
+}

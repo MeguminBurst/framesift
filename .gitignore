@@ -1,0 +1,9 @@
+node_modules/
+dist/
+artifacts/
+*.log
+.env*
+.DS_Store
+*.trace.json
+*.trace.json.gz
+!/examples/*.trace.json.gz

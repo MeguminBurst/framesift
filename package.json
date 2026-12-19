@@ -1,0 +1,26 @@
+{
+  "name": "framesift",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Compare Chrome main-thread traces locally. Interactive HTML, source evidence and regression budgets.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24.14.0" },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node test/suite.ts",
+    "build": "npm run check && node scripts/build.mjs",
+    "test:browser": "node test/browser.mjs",
+    "record": "node scripts/record.mjs",
+    "bench": "node scripts/bench.ts",
+    "fmt": "prettier --write src test scripts lab --ignore-unknown",
+    "format:check": "prettier --check src test scripts lab --ignore-unknown"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.56.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  }
+}
